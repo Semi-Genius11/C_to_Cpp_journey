@@ -1,5 +1,5 @@
 # C_to_Cpp_journey
-hey im Scott .
+hey im Semi-Genius <-- yeah its my username.
 im just a teen,15 years old in 2026 starting with C and preparing for C++
 
 hope you like my codes and support me.
